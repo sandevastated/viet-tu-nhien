@@ -10,7 +10,8 @@ Cách dùng:
                                       viết (content hoặc new_string), có dấu cấm thì
                                       in ra stderr và thoát mã 2.
 
-Mã thoát: 0 khi không có lỗi dấu, 1 khi có lỗi dấu (chế độ thường).
+Mã thoát (chế độ thường): 0 khi không có lỗi dấu, 1 khi có lỗi dấu,
+2 khi không đọc được một file (các file khác vẫn được soát).
 Nhóm khác chỉ là gợi ý, không làm hỏng mã thoát.
 """
 import json
@@ -194,13 +195,21 @@ def main(argv):
     only_punct = "--only-punct" in argv
     files = [a for a in argv if not a.startswith("--")] or ["-"]
     bad = False
+    broken = False
     for f in files:
-        text = sys.stdin.read() if f == "-" else open(f, encoding="utf-8", errors="ignore").read()
+        try:
+            text = sys.stdin.read() if f == "-" else open(f, encoding="utf-8", errors="ignore").read()
+        except OSError as e:
+            print(f"{f}: không đọc được file ({e.strerror})", file=sys.stderr)
+            broken = True
+            continue
         found = check_text(text, only_punct)
         report(f, found)
         bad = bad or any(g == "DAU-CAM" for _, g, _, _ in found)
         if not found:
             print(f"{f}: sạch")
+    if broken:
+        return 2
     return 1 if bad else 0
 
 
