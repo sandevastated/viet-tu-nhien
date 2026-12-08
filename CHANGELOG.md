@@ -4,6 +4,8 @@ Mọi thay đổi đáng kể của dự án ghi ở đây. Định dạng theo 
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-08
+
 ### Changed
 
 - `check_vi.py` trả mã 2 khi không đọc được file, thay cho lỗi Python và mã 1 trùng với mã báo dấu cấm.
@@ -20,5 +22,6 @@ Mọi thay đổi đáng kể của dự án ghi ở đây. Định dạng theo 
 - Danh sách nguồn người Việt viết trước 2022.
 - Script `check_vi.py` soát dấu cấm, văn AI, dịch máy, từ cứng và câu quá dài; chạy được làm hook PostToolUse của Claude Code.
 
-[Unreleased]: https://github.com/sandevastated/viet-tu-nhien/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/sandevastated/viet-tu-nhien/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/sandevastated/viet-tu-nhien/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/sandevastated/viet-tu-nhien/releases/tag/v1.0.0
