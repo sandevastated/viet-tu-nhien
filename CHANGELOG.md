@@ -4,6 +4,11 @@ Mọi thay đổi đáng kể của dự án ghi ở đây. Định dạng theo 
 
 ## [Unreleased]
 
+### Changed
+
+- `check_vi.py` trả mã 2 khi không đọc được file, thay cho lỗi Python và mã 1 trùng với mã báo dấu cấm.
+- README ghi lệnh đầy đủ cho từng chế độ của script, phiên bản Claude Code đã thử, cách kiểm skill đã nạp và cách thử hook.
+
 ## [1.0.0] - 2026-12-08
 
 ### Added
