@@ -1,0 +1,23 @@
+name: Đề xuất
+description: Đề xuất luật mới, mẫu lỗi mới hay cải tiến.
+title: "[Đề xuất]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Đề xuất này giải quyết chuyện gì?
+      description: Bạn đang muốn sửa kiểu câu nào, và skill hiện tại vướng ở đâu.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Bạn muốn thay đổi gì
+      description: Kèm một cặp câu cũ và câu sửa làm ví dụ.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Cách khác bạn đã nghĩ tới

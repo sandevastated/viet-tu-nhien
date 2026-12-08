@@ -1,0 +1,59 @@
+name: Báo lỗi
+description: Skill sửa chưa đúng, hoặc script báo sai.
+title: "[Lỗi]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn đã báo lỗi. Bỏ dữ liệu mật trong bài mẫu và ảnh chụp trước khi đăng; bài bịa ra cũng được. Lỗi bảo mật thì báo qua tab Security, không báo ở đây.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Lỗi nằm ở đâu?
+      options:
+        - Bản sửa của skill (câu vẫn chưa tự nhiên, sai ý, mất tiêu đề)
+        - Skill không nạp khi nhờ sửa văn, hoặc nạp nhầm
+        - Script check_vi.py báo sai hoặc bỏ sót
+        - Chế độ hook của script
+        - Tài liệu (README, references)
+        - Không rõ
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Bạn đã làm gì
+      description: Bài gốc hoặc câu đưa cho Claude, và lời nhờ sửa, để người khác tái hiện được.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Bạn muốn thấy gì
+      description: Câu bạn muốn thấy thay vào, nếu có.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Kết quả thực tế
+      description: Bản Claude trả về, hoặc dòng script in ra.
+    validations:
+      required: true
+  - type: input
+    id: claude-version
+    attributes:
+      label: Phiên bản Claude Code
+      description: Kết quả của `claude --version`.
+  - type: input
+    id: python-version
+    attributes:
+      label: Phiên bản Python
+      description: Kết quả của `python3 --version`, nếu lỗi ở script.
+  - type: input
+    id: version
+    attributes:
+      label: Phiên bản skill
+      description: Tag hoặc commit.
+      placeholder: v1.0.0
