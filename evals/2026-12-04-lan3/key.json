@@ -1,0 +1,72 @@
+{
+ "key": {
+  "1": {
+   "A": "base",
+   "B": "skill"
+  },
+  "2": {
+   "A": "skill",
+   "B": "base"
+  },
+  "3": {
+   "A": "skill",
+   "B": "base"
+  },
+  "4": {
+   "A": "skill",
+   "B": "base"
+  },
+  "5": {
+   "A": "skill",
+   "B": "base"
+  }
+ },
+ "stats": {
+  "1-base": {
+   "words": 176,
+   "loi": {}
+  },
+  "1-skill": {
+   "words": 160,
+   "loi": {}
+  },
+  "2-skill": {
+   "words": 261,
+   "loi": {}
+  },
+  "2-base": {
+   "words": 255,
+   "loi": {
+    "tu-cung": 1
+   }
+  },
+  "3-skill": {
+   "words": 211,
+   "loi": {}
+  },
+  "3-base": {
+   "words": 194,
+   "loi": {}
+  },
+  "4-skill": {
+   "words": 338,
+   "loi": {}
+  },
+  "4-base": {
+   "words": 324,
+   "loi": {
+    "dich-may": 1
+   }
+  },
+  "5-skill": {
+   "words": 164,
+   "loi": {}
+  },
+  "5-base": {
+   "words": 165,
+   "loi": {
+    "dich-may": 1
+   }
+  }
+ }
+}

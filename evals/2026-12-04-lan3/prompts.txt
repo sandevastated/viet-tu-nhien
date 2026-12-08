@@ -1,0 +1,5 @@
+Giải thích ROAS cho chủ shop mới chạy quảng cáo Meta, khoảng 150 chữ.
+Viết một report ngắn khoảng 200 chữ: sau 14 ngày bật CAPI, Event Match Quality của Purchase tăng từ 5,8 lên 7,9. Meta ghi 248 đơn Purchase, 14 ngày trước đó ghi 210 đơn. Shopify ghi 305 đơn và 300 đơn ở hai kỳ tương ứng. Nêu nhận xét và giới hạn của số liệu.
+Viết email ngắn cho team dev: trên store test, event AddToCart không bắn ở trang sản phẩm khi dùng theme mới, theme cũ vẫn bắn bình thường. Nhờ team kiểm tra.
+Viết một ghi chú wiki ngắn về deduplication event của Meta: nó là gì, hoạt động thế nào, khi nào hay bị lỗi.
+Chủ shop hỏi: "Sao số đơn trên Meta khác số đơn trên Shopify vậy?" Trả lời ngắn gọn trong chat.

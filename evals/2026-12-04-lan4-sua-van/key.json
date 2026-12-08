@@ -1,0 +1,42 @@
+{
+ "key": {
+  "1": {
+   "A": "skill",
+   "B": "base"
+  },
+  "2": {
+   "A": "skill",
+   "B": "base"
+  },
+  "3": {
+   "A": "base",
+   "B": "skill"
+  }
+ },
+ "stats": {
+  "1-skill": {
+   "words": 69,
+   "loi": {}
+  },
+  "1-base": {
+   "words": 81,
+   "loi": {}
+  },
+  "2-skill": {
+   "words": 151,
+   "loi": {}
+  },
+  "2-base": {
+   "words": 179,
+   "loi": {}
+  },
+  "3-base": {
+   "words": 119,
+   "loi": {}
+  },
+  "3-skill": {
+   "words": 138,
+   "loi": {}
+  }
+ }
+}

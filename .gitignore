@@ -1,0 +1,9 @@
+# Local-only
+*.audit.md
+.env*
+!.env.example
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store

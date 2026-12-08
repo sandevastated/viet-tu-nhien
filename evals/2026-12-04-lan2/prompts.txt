@@ -1,0 +1,5 @@
+Giải thích attribution window của Meta cho người mới học chạy quảng cáo, khoảng 150 chữ.
+Viết một report ngắn khoảng 200 chữ: trong 7 ngày, Shopify ghi 120 đơn, Meta Ads Manager ghi 95 đơn Purchase cho cùng store. Nêu các lý do có thể và giới hạn của phép so sánh này.
+Viết email ngắn cho team dev: trên store test, event Purchase bị gửi hai lần cho cùng một đơn (một lần từ pixel, một lần từ CAPI) mà Meta không gộp lại. Nhờ team kiểm tra event_id.
+Viết một ghi chú wiki ngắn về Event Match Quality của Meta: nó là gì, đo cái gì, vì sao quan trọng.
+Shop Shopify mới mở thì nên dùng pixel hay Conversions API? Trả lời ngắn gọn cho chủ shop.
